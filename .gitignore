@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Screenshots (keep local only)
+*.png
+*.jpg
+*.jpeg
+
+# HTML output (generated)
+steam_free_games.html
+
+# Temp / debug files
+*_test.txt
+*_debug.txt
